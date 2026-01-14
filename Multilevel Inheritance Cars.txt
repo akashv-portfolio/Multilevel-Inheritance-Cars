@@ -1,0 +1,27 @@
+public class cars{
+    public static void main(String[] args){
+        creta c=new creta();
+        c.bcar();
+        c.hcar();
+        c.ccar();
+    }
+}
+
+class bcars{
+    void bcar(){
+        System.out.println("This is a Car");
+    }
+}
+
+class hyundai extends bcars{
+    void hcar(){
+        System.out.println("This is a Hyundai Car");
+    }
+}
+
+class creta extends hyundai{
+    void ccar(){
+        System.out.println("This is a Hyundai Creta Car");
+    }
+}
+
